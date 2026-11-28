@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Text Case Converter - Upper, Lower & Title Case</title>
+<meta name="description" content="Convert text to UPPERCASE, lowercase, Title Case and Sentence case online for free. Change text case in your browser, no sign-up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://your-site.pages.dev/text-case-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Text Case Converter - Upper, Lower & Title Case">
+<meta property="og:description" content="Convert text to UPPERCASE, lowercase, Title Case and Sentence case online for free. Change text case in your browser, no sign-up.">
+<meta property="og:url" content="https://your-site.pages.dev/text-case-converter.html">
+<meta property="og:site_name" content="FreeToolsHub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Text Case Converter - Upper, Lower & Title Case">
+<meta name="twitter:description" content="Convert text to UPPERCASE, lowercase, Title Case and Sentence case online for free. Change text case in your browser, no sign-up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this text case converter free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free with no sign-up and no limit on how much text you convert in your browser."}},{"@type":"Question","name":"What is Title Case?","acceptedAnswer":{"@type":"Answer","text":"Title Case capitalises the first letter of most words, like 'The Quick Brown Fox'. It is used for headings, book titles, and article titles."}},{"@type":"Question","name":"What is Sentence case?","acceptedAnswer":{"@type":"Answer","text":"Sentence case capitalises only the first letter of each sentence, like normal writing. The rest of the words stay lowercase unless they are proper names."}},{"@type":"Question","name":"Is my text uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Your text is converted on your own device with JavaScript. It never leaves your computer or phone."}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="FreeToolsHub home"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span>Free<em>Tools</em>Hub</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">Tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Dark / light mode"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main class="tool-page"><div class="container">
+  <p class="breadcrumb"><a href="index.html">Home</a> / Text Case Converter</p>
+  <div class="tool-head">
+    <span class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span>
+    <div><h1>Text Case Converter</h1><p class="lead">Change text to UPPERCASE, lowercase, Title Case, Sentence case and more. Free, instant, and private.</p></div>
+  </div>
+
+  <div class="tool-box">
+    <div class="field"><label for="inputText">Your text</label><textarea id="inputText" placeholder="Type or paste your text here…" rows="7">The quick brown fox jumps over the lazy dog.</textarea></div>
+    <div class="btn-row">
+      <button class="btn" data-case="upper" type="button">UPPERCASE</button>
+      <button class="btn" data-case="lower" type="button">lowercase</button>
+      <button class="btn" data-case="title" type="button">Title Case</button>
+      <button class="btn" data-case="sentence" type="button">Sentence case</button>
+      <button class="btn btn-secondary" data-case="capitalized" type="button">Capitalized Words</button>
+      <button class="btn btn-secondary" data-case="alternating" type="button">aLtErNaTiNg</button>
+      <button class="btn btn-secondary" data-case="inverse" type="button">iNVERSE cASE</button>
+    </div>
+    <div class="field" style="margin-top:18px"><label for="outputText">Converted text</label><textarea id="outputText" rows="7" readonly placeholder="Your converted text will appear here…"></textarea></div>
+    <div class="grid-3">
+      <div class="stat-box"><strong id="wordCount">0</strong><span>Words</span></div>
+      <div class="stat-box"><strong id="charCount">0</strong><span>Characters</span></div>
+      <div class="stat-box"><strong id="lineCount">0</strong><span>Lines</span></div>
+    </div>
+    <div class="btn-row"><button class="btn btn-success" id="copyBtn" type="button">Copy Converted Text</button><button class="btn btn-secondary" id="sampleBtn" type="button">Try Sample</button><button class="btn btn-secondary" id="clearBtn" type="button">Clear</button></div>
+    <p id="status" style="margin-top:12px"></p>
+  </div>
+
+  <h2>How to use the Text Case Converter</h2>
+  <ol class="steps"><li>Type or paste your text in the first box.</li><li>Click a case button — for example <strong>UPPERCASE</strong>, <strong>lowercase</strong>, or <strong>Title Case</strong>.</li><li>Read the converted text in the second box.</li><li>Click <strong>Copy Converted Text</strong> to copy it, then paste it where you need it.</li></ol>
+
+  <h2>When do you need to change text case?</h2>
+  <p>Headings look better in Title Case, while normal writing uses Sentence case. A form may ask for a name in UPPERCASE, or a social media post may need all lowercase for style. Fixing case by hand is slow and easy to get wrong, especially in a long document. This tool changes the whole text in one click, so you can fix a title, a list, or a whole paragraph in seconds.</p>
+
+  <h2>Frequently Asked Questions</h2>
+  <details class="faq"><summary>Is this text case converter free?</summary><p>Yes. It is free with no sign-up and no limit on how much text you convert in your browser.</p></details>
+  <details class="faq"><summary>What is Title Case?</summary><p>Title Case capitalises the first letter of most words, like 'The Quick Brown Fox'. It is used for headings, book titles, and article titles.</p></details>
+  <details class="faq"><summary>What is Sentence case?</summary><p>Sentence case capitalises only the first letter of each sentence, like normal writing. The rest of the words stay lowercase unless they are proper names.</p></details>
+  <details class="faq"><summary>Is my text uploaded to a server?</summary><p>No. Your text is converted on your own device with JavaScript. It never leaves your computer or phone.</p></details>
+
+  <h2>Related Tools</h2>
+  <div class="related">
+    <a href="word-counter.html">Word Counter<small>Count words and characters live</small></a>
+    <a href="password-generator.html">Password Generator<small>Make strong, random passwords</small></a>
+    <a href="qr-code-generator.html">QR Code Generator<small>Make a QR code for a link or text</small></a>
+  </div>
+</div></main>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><div><h4>FreeToolsHub</h4><p style="color:var(--muted)">10 free online tools that run in your browser. No sign-up, no uploads, no watermarks.</p></div><div><h4>Popular Tools</h4><ul><li><a href="image-compressor.html">Image Compressor</a></li><li><a href="pdf-merger.html">PDF Merger</a></li><li><a href="qr-code-generator.html">QR Code Generator</a></li><li><a href="password-generator.html">Password Generator</a></li></ul></div><div><h4>More Tools</h4><ul><li><a href="image-converter.html">Image Converter</a></li><li><a href="word-counter.html">Word Counter</a></li><li><a href="unit-converter.html">Unit Converter</a></li><li><a href="age-calculator.html">Age Calculator</a></li></ul></div><div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></div><div class="footer-bottom">© <span id="year">2026</span> FreeToolsHub. All tools are free to use.</div></div></footer>
+<script src="script.js"></script>
+<script>
+(function(){
+  var input=document.getElementById('inputText'), output=document.getElementById('outputText'),
+      status=document.getElementById('status');
+  var smallWords=['a','an','the','and','but','or','for','nor','on','at','to','by','in','of','with','as'];
+  function titleCase(t){
+    return t.toLowerCase().replace(/\b\w+/g,function(w,i){
+      if(i>0 && smallWords.indexOf(w)!==-1) return w;
+      return w.charAt(0).toUpperCase()+w.slice(1);
+    }).replace(/(^\s*\w|[\.\!\?]\s+\w)/g,function(m){ return m.toUpperCase(); });
+  }
+  function sentenceCase(t){
+    var s=t.toLowerCase();
+    return s.replace(/(^\s*[a-z]|[.!?]\s+[a-z])/g,function(m){ return m.toUpperCase(); });
+  }
+  function convert(kind){
+    var t=input.value;
+    if(!t.trim()){ status.innerHTML='<span class="error-text">Please type or paste some text first.</span>'; output.value=''; updateCounts(); return; }
+    var r=t;
+    if(kind==='upper') r=t.toUpperCase();
+    else if(kind==='lower') r=t.toLowerCase();
+    else if(kind==='title') r=titleCase(t);
+    else if(kind==='sentence') r=sentenceCase(t);
+    else if(kind==='capitalized') r=t.toLowerCase().replace(/\b\w/g,function(c){ return c.toUpperCase(); });
+    else if(kind==='alternating'){ var on=true; r=t.split('').map(function(c){ if(/[a-zA-Z]/.test(c)){ var o=on?c.toLowerCase():c.toUpperCase(); on=!on; return o; } return c; }).join(''); }
+    else if(kind==='inverse') r=t.split('').map(function(c){ return c===c.toUpperCase()?c.toLowerCase():c.toUpperCase(); }).join('');
+    output.value=r; status.innerHTML='<span class="success-text">Done.</span>'; updateCounts();
+  }
+  function updateCounts(){
+    var t=output.value||input.value;
+    document.getElementById('wordCount').textContent=t.trim()?t.trim().split(/\s+/).length:0;
+    document.getElementById('charCount').textContent=t.length;
+    document.getElementById('lineCount').textContent=t?t.split('\n').length:0;
+  }
+  document.querySelectorAll('[data-case]').forEach(function(b){ b.addEventListener('click',function(){ convert(b.getAttribute('data-case')); }); });
+  input.addEventListener('input',updateCounts);
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    if(!output.value){ status.innerHTML='<span class="error-text">Convert some text first, then copy it.</span>'; return; }
+    FTH.copyText(output.value,function(){ FTH.showToast('Converted text copied'); });
+  });
+  document.getElementById('sampleBtn').addEventListener('click',function(){ input.value='the quick brown fox jumps over the lazy dog. this is a sample sentence for testing.'; convert('title'); });
+  document.getElementById('clearBtn').addEventListener('click',function(){ input.value=''; output.value=''; status.textContent=''; updateCounts(); input.focus(); });
+  updateCounts();
+})();
+</script>
+</body>
+</html>
